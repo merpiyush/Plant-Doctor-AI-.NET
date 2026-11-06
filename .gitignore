@@ -1,5 +1,31 @@
+# Visual Studio & Build Artifacts
 .vs/
 bin/
 obj/
 *.user
 *.suo
+*.pdb
+*.cache
+
+# Secrets, Database Names & Connection Strings
+ConnectionStrings.config
+*.secrets.config
+Web.secrets.config
+Web.local.config
+AppSettings.secrets.config
+.env
+.env.*
+
+# Local Database Files & Dumps
+*.mdf
+*.ldf
+*.bak
+App_Data/*.local.sql
+App_Data/SeedPlantsAndCare.sql
+
+# User Uploaded Media
+Assets/Uploads/*
+!Assets/Uploads/.gitkeep
+
+# Local Notes & Exam PDFs
+asp_net rubrix.pdf
