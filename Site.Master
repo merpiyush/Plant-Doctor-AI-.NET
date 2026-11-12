@@ -1,4 +1,4 @@
-﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="PlantDoctorAI.SiteMaster" %>
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="PlantDoctorAI.SiteMaster" %>
 <!DOCTYPE html>
 <html lang="en">
 <head runat="server">
@@ -17,7 +17,7 @@
             </a>
             <a href="Profile.aspx" class="topbar-user">
                 <span><%= Session["UserName"] ?? "Arjun" %></span>
-                <span class="topbar-avatar">A</span>
+                <span class="topbar-avatar"><%= (Session["UserName"] ?? "A").ToString().Substring(0, 1).ToUpper() %></span>
             </a>
         </header>
 
@@ -33,7 +33,7 @@
                     <div class="side-title">Account</div>
                     <a href="Profile.aspx" class="<%= Active("Profile,EditProfile,ChangePassword") %>"><span class="ico">👤</span><span>Profile</span></a>
                     <a href="HelpSupport.aspx" class="<%= Active("HelpSupport") %>"><span class="ico">❓</span><span>Help &amp; Support</span></a>
-                    <a href="Login.aspx" class="side-item logout"><span class="ico">🚪</span><span>Logout</span></a>
+                    <a href="Login.aspx?logout=1" class="side-item logout"><span class="ico">🚪</span><span>Logout</span></a>
                 </nav>
 
                 <div class="side-help">
