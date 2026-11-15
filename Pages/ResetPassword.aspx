@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Reset Password" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="ResetPassword.aspx.cs" Inherits="PlantDoctorAI.Pages.ResetPassword" %>
+<%@ Page Title="Reset Password" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="ResetPassword.aspx.cs" Inherits="PlantDoctorAI.Pages.ResetPassword" %>
 <asp:Content ID="Hero" ContentPlaceHolderID="HeroContent" runat="server">
     <h2>A fresh start for your account.</h2>
     <p>Set a new password and you are ready to get back to your plants.</p>
@@ -8,6 +8,7 @@
 <div class="auth-icon-badge"><span class="ico">🔒</span></div>
 <h3>Create Your Password</h3>
 <p class="auth-sub">Choose a strong password you have not used before.</p>
+<asp:Label ID="lblMessage" runat="server" />
 
 <div class="form-group">
   <label class="form-label">New Password</label>
