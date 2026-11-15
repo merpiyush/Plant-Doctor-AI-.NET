@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Verify Code" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="VerifyCode.aspx.cs" Inherits="PlantDoctorAI.Pages.VerifyCode" %>
+<%@ Page Title="Verify Code" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="VerifyCode.aspx.cs" Inherits="PlantDoctorAI.Pages.VerifyCode" %>
 <asp:Content ID="Hero" ContentPlaceHolderID="HeroContent" runat="server">
     <h2>Almost there - just one code away.</h2>
     <p>Enter the code we sent to confirm it is really you.</p>
@@ -9,6 +9,7 @@
 <div class="auth-icon-badge"><span class="ico">🛡️</span></div>
 <h3>Enter Verification Code</h3>
 <p class="auth-sub">We sent a 6 digit code to your email.</p>
+<asp:Label ID="lblMessage" runat="server" />
 
 <div class="form-group">
   <asp:TextBox ID="txtCode" runat="server" CssClass="pd-input otp-single" MaxLength="6" placeholder="000000" />

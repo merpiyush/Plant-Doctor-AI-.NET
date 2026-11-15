@@ -1,4 +1,4 @@
-﻿<%@ Page Title="Forgot Password" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="ForgotPassword.aspx.cs" Inherits="PlantDoctorAI.Pages.ForgotPassword" %>
+<%@ Page Title="Forgot Password" Language="C#" MasterPageFile="~/Auth.Master" AutoEventWireup="true" CodeBehind="ForgotPassword.aspx.cs" Inherits="PlantDoctorAI.Pages.ForgotPassword" %>
 <asp:Content ID="Hero" ContentPlaceHolderID="HeroContent" runat="server">
     <h2>We've got you covered.</h2>
     <p>Tell us your email and we will help you get back into your account in a minute.</p>
@@ -9,6 +9,7 @@
 <div class="auth-icon-badge"><span class="ico">🔒</span></div>
 <h3>Forgot Password?</h3>
 <p class="auth-sub">Enter your email and we will send you a 6 digit code.</p>
+<asp:Label ID="lblMessage" runat="server" />
 
 <div class="form-group">
   <label class="form-label">Email</label>
