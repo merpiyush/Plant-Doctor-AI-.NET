@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace PlantDoctorAI.Pages
 {
@@ -17,12 +17,25 @@ namespace PlantDoctorAI.Pages
         {
             if (!Page.IsValid) { return; }
 
-            Session["FullName"] = txtFullName.Text.Trim();
-            Session["UserName"] = txtFullName.Text.Trim().Split(' ')[0];
-            Session["Email"] = txtEmail.Text.Trim();
+            string newName = txtFullName.Text.Trim();
+            string newEmail = txtEmail.Text.Trim();
+            int userId = Session["UserId"] != null ? Convert.ToInt32(Session["UserId"]) : 1;
+            string error;
 
-            lblMessage.CssClass = "alert alert-success";
-            lblMessage.Text = "Profile updated successfully.";
+            if (DbHelper.UpdateUserProfile(userId, newName, newEmail, out error))
+            {
+                Session["FullName"] = newName;
+                Session["UserName"] = newName.Split(' ')[0];
+                Session["Email"] = newEmail;
+
+                lblMessage.CssClass = "alert alert-success";
+                lblMessage.Text = "Profile updated successfully in the database.";
+            }
+            else
+            {
+                lblMessage.CssClass = "alert alert-error";
+                lblMessage.Text = error;
+            }
         }
     }
 }

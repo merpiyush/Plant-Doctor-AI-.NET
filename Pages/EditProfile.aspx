@@ -1,10 +1,10 @@
-﻿<%@ Page Title="Edit Profile" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="EditProfile.aspx.cs" Inherits="PlantDoctorAI.Pages.EditProfile" %>
+<%@ Page Title="Edit Profile" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="EditProfile.aspx.cs" Inherits="PlantDoctorAI.Pages.EditProfile" %>
 <asp:Content ID="Main" ContentPlaceHolderID="MainContent" runat="server">
 <a href="Profile.aspx" class="back-btn" title="Back">&larr;</a>
 <div class="center-head"><h1 class="page-title">Edit Profile</h1><p class="page-sub">Update your personal details.</p></div>
 
 <div class="card form-card">
-    <div class="profile-avatar" style="background:linear-gradient(135deg,#66BB6A,#1B5E20);display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;font-weight:700">A</div>
+    <div class="profile-avatar" style="background:linear-gradient(135deg,#66BB6A,#1B5E20);display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;font-weight:700"><%= (Session["UserName"] ?? "A").ToString().Substring(0, 1).ToUpper() %></div>
     <asp:Label ID="lblMessage" runat="server" />
 
     <div class="form-group">
