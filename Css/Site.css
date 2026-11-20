@@ -1,4 +1,4 @@
-﻿/* ======================================================================
+/* ======================================================================
    Site.css - PLANT DOCTOR AI (only stylesheet of the project)
 
    FIND THE CSS OF A PAGE:  press Ctrl+F and type the page name
@@ -1655,6 +1655,267 @@ textarea.pd-input {
     .tip-box li {
         margin-bottom: 4px;
     }
+
+.care-top-nav {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.care-breadcrumbs {
+    font-size: 13px;
+    color: var(--text-2);
+}
+
+    .care-breadcrumbs a {
+        color: var(--green);
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .care-breadcrumbs a:hover {
+            text-decoration: underline;
+        }
+
+    .care-breadcrumbs span {
+        color: var(--text);
+        font-weight: 600;
+    }
+
+.care-selector-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    box-shadow: var(--shadow-sm);
+}
+
+    .care-selector-bar .tabs {
+        margin-bottom: 0 !important;
+    }
+
+.care-dropdown-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.care-select-label {
+    font-size: 13.5px;
+    color: var(--text-label);
+    white-space: nowrap;
+}
+
+.guide-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform .15s, box-shadow .15s, border-color .15s;
+}
+
+    .guide-card:hover {
+        transform: translateY(-2px);
+        border-color: var(--green-border-hover);
+        box-shadow: var(--shadow-md);
+    }
+
+.guide-card-title {
+    font-weight: 700;
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    color: var(--text);
+}
+
+.guide-card-tag {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: var(--pill);
+    background: var(--green-soft);
+    color: var(--green);
+    font-weight: 600;
+}
+
+.guide-card-highlight {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--green-dark);
+    margin-bottom: 6px;
+}
+
+.guide-card-desc {
+    font-size: 13px;
+    color: var(--text-medium);
+    line-height: 1.5;
+}
+
+.care-action-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    box-shadow: var(--shadow-sm);
+}
+
+.care-action-info {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.care-action-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+    .care-action-stat span {
+        font-size: 11.5px;
+        color: var(--text-2);
+        text-transform: uppercase;
+        letter-spacing: .4px;
+        font-weight: 600;
+    }
+
+    .care-action-stat strong {
+        font-size: 14.5px;
+        color: var(--text);
+        margin-top: 2px;
+    }
+
+.care-action-btns {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.trouble-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.trouble-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    box-shadow: var(--shadow-sm);
+    transition: all .15s;
+}
+
+    .trouble-card:hover {
+        border-color: var(--green-border-hover);
+        box-shadow: var(--shadow-md);
+    }
+
+.trouble-left {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.trouble-symptom {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text);
+}
+
+.trouble-cause {
+    font-size: 12.5px;
+    color: var(--text-2);
+}
+
+.trouble-sol {
+    font-size: 13px;
+    color: var(--text-medium);
+}
+
+.seasonal-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    box-shadow: var(--shadow-sm);
+    text-align: left;
+}
+
+.seasonal-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-weight: 700;
+    font-size: 14.5px;
+}
+
+.seasonal-summary {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--green);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+.seasonal-desc {
+    font-size: 12.5px;
+    color: var(--text-medium);
+    line-height: 1.45;
+}
+
+@media print {
+    .topbar,
+    .sidebar,
+    .no-print,
+    .back-btn,
+    .care-top-nav,
+    .care-selector-bar,
+    .care-action-card,
+    .btn-row {
+        display: none !important;
+    }
+
+    body, .app-body, .main {
+        background: #fff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .card, .tile, .guide-card, .trouble-card, .seasonal-card, .tip-box {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        break-inside: avoid;
+    }
+
+    .plant-hero {
+        height: 140px !important;
+        box-shadow: none !important;
+    }
+}
 
 /* ======================================================================
    12.  PROFILE PAGE  (Profile.aspx)
