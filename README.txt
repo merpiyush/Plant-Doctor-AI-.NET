@@ -1,20 +1,23 @@
 PLANT DOCTOR AI  -  ASP.NET Web Forms (.NET Framework 4.7.2)
 
-RUN
- 1. Create the database: open App_Data/Database.sql in Visual Studio (SQL Server Object Explorer > New Query) and Execute.
- 2. Open PlantDoctorAI.sln and press F5. Start page: Pages/Splash.aspx (right-click > Set As Start Page).
+SETUP & RUN
+ 1. Copy ConnectionStrings.example.config to ConnectionStrings.config and configure your local MySQL server, database name, and user credentials.
+    (ConnectionStrings.config is ignored by .gitignore to protect database names and secrets.)
+ 2. Open App_Data/Database.sql, set your database name, and execute it in phpMyAdmin / MySQL.
+ 3. Open PlantDoctorAI.sln in Visual Studio and press F5. Start page: Pages/Splash.aspx.
 
 FOLDERS
- (root)          Auth.Master  (login screens)      Site.Master (top bar + sidebar)      Web.config
- Pages/          all 19 web forms (.aspx + .aspx.cs)
+ (root)          Auth.Master, Site.Master, Web.config, ConnectionStrings.example.config, DbHelper.cs
+ Pages/          all 19 Web Forms (.aspx + .aspx.cs)
  Css/            Site.css
  Assets/Images/  plants/*.svg
+ Assets/Uploads/ user uploaded scan photos (git-ignored)
+ Lib/            MySql.Data.dll
  App_Data/       Database.sql
 
-WHERE TO LEARN
- Register validation + database INSERT : Pages/CreateAccount.aspx  +  CreateAccount.aspx.cs   (connection string = Web.config)
- Login validation                      : Pages/Login.aspx          +  Login.aspx.cs
- Other validation                      : ForgotPassword, VerifyCode, ResetPassword (CompareValidator), EditProfile, ChangePassword, HelpSupport
- Collection + delegate + class + method: Pages/PlantGuides.aspx.cs   (List<Plant>, PlantRule delegate, Filter method)
- All other pages are UI only: buttons and links redirect to the next page.
- Default user name is Arjun.
+KEY MODULES
+ Authentication & Security : Pages/CreateAccount.aspx.cs, Login.aspx.cs, ForgotPassword.aspx.cs, VerifyCode.aspx.cs, ResetPassword.aspx.cs
+ Profile & Session State   : Pages/Profile.aspx, EditProfile.aspx.cs, ChangePassword.aspx.cs, Site.Master
+ Plant Care & OOP          : Pages/PlantGuides.aspx.cs, PlantDetails.aspx.cs, CareGuide.aspx.cs
+ AI Scan & History         : Pages/ScanPlant.aspx.cs, Analyzing.aspx, HealthyResult.aspx, DiseaseResult.aspx, ScanHistory.aspx.cs
+ Support & Feedback        : Pages/HelpSupport.aspx.cs
