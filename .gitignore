@@ -29,3 +29,9 @@ Assets/Uploads/*
 
 # Local Notes & Exam PDFs
 asp_net rubrix.pdf
+
+ConnectionStrings.config
+Assets/Uploads/*
+!Assets/Uploads/.gitkeep
+*.pdf
+README (2).md
